@@ -5,10 +5,11 @@ import argparse
 
 parser = argparse.ArgumentParser()
 parser.add_argument('year')
+parser.add_argument('days', default=25, type=int)
 
 args = parser.parse_args()
 
-for d in range(1,26):
+for d in range(1,args.days+1):
     d = int(d)
     d_dir = Path(f'{args.year}/{d:02}')
 
